@@ -1,3 +1,14 @@
+<p align="center">
+  <img src=".github/banner.svg" width="100%" alt="ASUS Fan Control Driver: unprivileged max-fan PWM toggle for ASUS laptops on Linux">
+</p>
+
+<p align="center">
+  <a href="https://raveneibu.github.io/"><img src="https://img.shields.io/badge/SYS--04-Linux_%26_Hardware-4CC9F0?style=flat-square&labelColor=0D1117" alt="SYS-04"></a>
+  <img src="https://img.shields.io/badge/platform-Linux_(asus--nb--wmi)-2A313C?style=flat-square&labelColor=0D1117" alt="Platform">
+  <img src="https://img.shields.io/badge/stack-Shell_%C2%B7_hwmon_%C2%B7_udev-2A313C?style=flat-square&labelColor=0D1117" alt="Stack">
+  <img src="https://img.shields.io/github/license/RavenEibu/asus-fan-control-driver?style=flat-square&labelColor=0D1117&color=2A313C" alt="License">
+</p>
+
 # ASUS Fan Control — Linux driver/installer
 
 Control ASUS laptop fans from user space without granting full root access.
@@ -160,3 +171,7 @@ Issues and PRs are welcome — see **[CONTRIBUTE.md](./CONTRIBUTE.md)**.
 ## License
 
 **GPL‑3.0** — see [LICENSE](./LICENSE).
+
+---
+
+Part of **[The Bench by @RavenEibu](https://raveneibu.github.io/)** · Support open-source work via **[Ko-fi](https://ko-fi.com/raveneibu)** (USD) or **[Cafecito](https://cafecito.app/raveneibu)** (AR).
