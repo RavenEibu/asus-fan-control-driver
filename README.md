@@ -1,5 +1,11 @@
 <p align="center">
-  <img src=".github/banner.svg" width="100%" alt="ASUS Fan Control Driver: unprivileged max-fan PWM toggle for ASUS laptops on Linux">
+  <a href="https://raveneibu.github.io/#project-asus-fan-control-driver">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/banner-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset=".github/banner-light.png">
+      <img src=".github/banner-dark.png" width="100%" alt="ASUS Fan Control Driver: unprivileged max-fan PWM toggle for ASUS laptops on Linux">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
@@ -174,4 +180,4 @@ Issues and PRs are welcome — see **[CONTRIBUTE.md](./CONTRIBUTE.md)**.
 
 ---
 
-Part of **[The Bench by @RavenEibu](https://raveneibu.github.io/)** · Support open-source work via **[Ko-fi](https://ko-fi.com/raveneibu)** (USD) or **[Cafecito](https://cafecito.app/raveneibu)** (AR).
+Built by **Agustín Arce Martínez** (`@RavenEibu`) · **[Portfolio & CV](https://raveneibu.github.io/)** · Support via **[Ko-fi](https://ko-fi.com/raveneibu)** (USD) or **[Cafecito](https://cafecito.app/raveneibu)** (ARS).
