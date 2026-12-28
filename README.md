@@ -1,10 +1,6 @@
 <p align="center">
   <a href="https://raveneibu.github.io/#project-asus-fan-control-driver">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/banner-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset=".github/banner-light.png">
-      <img src=".github/banner-dark.png" width="100%" alt="ASUS Fan Control Driver: unprivileged max-fan PWM toggle for ASUS laptops on Linux">
-    </picture>
+    <img src=".github/banner.png" width="100%" alt="ASUS Max Fan: full-speed fans on ASUS laptops, without using sudo each time">
   </a>
 </p>
 
